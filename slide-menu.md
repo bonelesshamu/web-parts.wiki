@@ -67,11 +67,13 @@
 ```
 
 ## jquery
+一番下、toggle()だと縦（デフォルト：上から下）、slideToggle()だと横（デフォルト：左から右）。
+
 ```javascript
 $(function(){
   $('.nav-info')
   .on('click', function(){
-    $('.wrapper-headerinfo').toggle();
+    $('.wrapper-headerinfo').slideToggle();
   });
 });
 ```
