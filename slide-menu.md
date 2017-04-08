@@ -31,6 +31,36 @@
 .headerinfo-contents {
 	padding: 20px 4.1666666%;/* 4.1666666%（40px/960px） */
 }
+.wrapper-header {
+	border-top: solid 6px #000;
+}
+.header {
+	margin: 0 auto;
+	max-width: 960px;
+}
+.header .nav-info {
+	position: relative;
+	height: 45px;
+}
+.header .nav-info a {
+	display: block;
+	padding: 5px 0 0 0;
+	width: 90px;
+	height: 40px;
+	background: #000;
+	border-radius: 0 0 45px 45px;
+	color: #fff;
+	text-align: center;
+	font-size: 0.8em;
+	position: absolute;
+	right: 4.1666666%;/* 4.1666666%（40px/960px） */
+}
+.header .nav-info a:hover {
+	color: #ddd;
+}
+.header .nav-info a:active {
+	color: #bbb;
+}
 ```
 
 ## jquery
