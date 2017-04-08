@@ -2,4 +2,5 @@
 * [スライドメニュー](./slide-menu)
 * [レスポンシブメニュー](./responsive-menu)
 * [タブコンテンツ](./tab-content)
+* [サムネイルリスト](./thumbnail-list)
 * [テンプレ](./template)
