@@ -1,18 +1,44 @@
 # スライドメニュー
 
 ## html
-`	<div class="wrapper-headerinfo">
-		<div class="headerinfo">
-			<div class="headerinfo-contents clear">
-				<img src="images/hamu.png" width="300" height="120">
-				<p>とってもハムだよ！！</p>
-			</div>
-		</div>
-	</div>
-`
+```html
+<div class="wrapper-headerinfo">
+  <div class="headerinfo">
+    <div class="headerinfo-contents clear">
+      <p>内容</p>
+    </div>
+  </div>
+</div>
+
+<div class="wrapper-header">
+  <div class="header">
+    <div class="nav-info">
+      <a href="#">ACCESS</a>
+    </div>
+  </div>
+</div>
+```
 
 ## css
-'hoge'
+```css
+.wrapper-headerinfo {
+	display: none;
+}
+.headerinfo {
+	margin: 0 auto;
+	max-width: 960px;
+}
+.headerinfo-contents {
+	padding: 20px 4.1666666%;/* 4.1666666%（40px/960px） */
+}
+```
 
 ## jquery
-'hoge'
+```javascript
+$(function(){
+  $('.nav-info')
+  .on('click', function(){
+    $('.wrapper-headerinfo').toggle();
+  });
+});
+```
