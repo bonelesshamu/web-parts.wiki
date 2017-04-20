@@ -3,5 +3,5 @@
 * [レスポンシブメニュー](./responsive-menu)
 * [タブコンテンツ](./tab-content)
 * [サムネイルリスト](./thumbnail-list)
-* [テンプレ](./template)
 * [アコーディオン](./accordion)
+* [テンプレ](./template)
